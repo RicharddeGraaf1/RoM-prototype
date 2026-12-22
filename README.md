@@ -11,6 +11,9 @@ zelfstandige site naast [omgevingsdocumentenregister.nl](https://omgevingsdocume
 > (`rom.omgevingsdocumentenregister.nl`) stuurt daarheen door. `public/` bevat hier alleen die
 > doorverwijzing; de laatste versie van de losse site staat in commit `64b0e27`.
 > Het [realisatieplan](docs/REALISATIEPLAN.md) blijft hier.
+>
+> **Regels op maat wordt overgedragen aan andere mensen.** Begin bij `CLAUDE.md` in het
+> register (kopje Regels op maat) en lees dit plan voor de achtergrond.
 
 **Twee generaties in deze repo** (stand vóór de verhuizing):
 
